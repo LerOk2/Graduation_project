@@ -1,0 +1,88 @@
+﻿<Window x:Class="TransportApp.AccountantWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Бухгалтер" Height="839" Width="900" WindowState="Maximized" Background="#FF545C95" FontWeight="Bold" FontSize="14" Icon="/2.png">
+    <Grid Margin="10">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="15*"/>
+            <ColumnDefinition Width="23*"/>
+            <ColumnDefinition Width="402*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+
+        <!-- Фильтры -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10" Grid.ColumnSpan="3">
+            <TextBlock Text="Поиск по маркировке:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+            <TextBox x:Name="MarkingFilterBox" Width="200" TextChanged="MarkingFilterBox_TextChanged" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+            <TextBlock Text="Статус оплаты:" VerticalAlignment="Center" Margin="10,0,5,0"/>
+            <ComboBox x:Name="PaymentStatusFilterComboBox" Width="150" SelectionChanged="PaymentStatusFilterComboBox_SelectionChanged" BorderBrush="#FF545C95">
+                <ComboBox.Background>
+                    <LinearGradientBrush EndPoint="0,1">
+                        <GradientStop Color="#FFF0F0F0"/>
+                        <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                    </LinearGradientBrush>
+                </ComboBox.Background>
+                <ComboBoxItem>Все</ComboBoxItem>
+                <ComboBoxItem>Оплачен</ComboBoxItem>
+                <ComboBoxItem>Не оплачен</ComboBoxItem>
+            </ComboBox>
+        </StackPanel>
+        <Button x:Name="LogoutButton" Content="Выйти из аккаунта" Click="LogoutButton_Click" Width="150" Height="30" Margin="0,-7,0,0" Grid.Column="2" VerticalAlignment="Top" HorizontalAlignment="Right" Background="#FFA6B1E1" BorderBrush="#FF545C95"/>
+
+        <!-- Список грузов -->
+        <DataGrid x:Name="CargosGrid" AutoGenerateColumns="False" Margin="0,27,0,361" IsReadOnly="True" Grid.ColumnSpan="3" Grid.RowSpan="2" BorderBrush="#FF545C95" Background="#FFCCD2EE">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Маркировка" Binding="{Binding markingid}" Width="150"/>
+                <DataGridTextColumn Header="Вес (кг)" Binding="{Binding weight}" Width="100"/>
+                <DataGridTextColumn Header="Места" Binding="{Binding places}" Width="80"/>
+                <DataGridTextColumn Header="Статус" Binding="{Binding status}" Width="100"/>
+                <DataGridTextColumn Header="Статус оплаты" Binding="{Binding payment_status}" Width="100"/>
+                <DataGridTextColumn Header="Терминал ID" Binding="{Binding terminalid}" Width="80"/>
+                <DataGridTextColumn Header="Отправитель" Binding="{Binding Sender}" Width="250"/>
+                <DataGridTextColumn Header="Получатель" Binding="{Binding Receiver}" Width="250"/>
+                <DataGridTextColumn Header="Сумма" Binding="{Binding Amount}" Width="100"/>
+                <DataGridTextColumn Header="Дата прибытия" Binding="{Binding ArrivalDate}" Width="120"/>
+                <DataGridTemplateColumn Header="Действия" Width="*">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Button Content="Изменить СО" Click="ChangePaymentStatus_Click" Tag="{Binding markingid}" Background="#FFA6B1E1" BorderBrush="#FFCCD2EE"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Форма для изменения статуса оплаты и отчетов -->
+        <StackPanel Grid.Row="1" Grid.ColumnSpan="3" Margin="0,397,0,10">
+            <TextBlock Text="Изменить статус оплаты"/>
+            <ComboBox x:Name="CargoComboBox" Margin="0,5,0,10" DisplayMemberPath="markingid" SelectedValuePath="markingid" BorderBrush="#FF545C95">
+                <ComboBox.Background>
+                    <LinearGradientBrush EndPoint="0,1">
+                        <GradientStop Color="#FFF0F0F0"/>
+                        <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                    </LinearGradientBrush>
+                </ComboBox.Background>
+            </ComboBox>
+            <ComboBox x:Name="PaymentStatusComboBox" Margin="0,5,0,10" BorderBrush="#FF545C95">
+                <ComboBox.Background>
+                    <LinearGradientBrush EndPoint="0,1">
+                        <GradientStop Color="#FFF0F0F0"/>
+                        <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                    </LinearGradientBrush>
+                </ComboBox.Background>
+                <ComboBoxItem>Оплачен</ComboBoxItem>
+                <ComboBoxItem>Не оплачен</ComboBoxItem>
+            </ComboBox>
+            <Button Content="Сохранить статус оплаты" Click="SavePaymentStatus_Click" Margin="0,5,0,10" BorderBrush="#FFA6B1E1" Background="#FFA6B1E1" Height="26"/>
+            <TextBlock Text="Отчет по оплатам за период"/>
+            <DatePicker x:Name="ReportStartDatePicker" Margin="0,5,0,5" BorderBrush="#FFCCD2EE" Background="#FFCCD2EE"/>
+            <DatePicker x:Name="ReportEndDatePicker" Margin="0,5,0,10" Background="#FFCCD2EE" BorderBrush="#FFCCD2EE"/>
+            <Button Content="Сгенерировать отчет" Click="GenerateReport_Click" Margin="0,5,0,0" Background="#FFA6B1E1" BorderBrush="#FFA6B1E1" Height="26"/>
+        </StackPanel>
+    </Grid>
+</Window>

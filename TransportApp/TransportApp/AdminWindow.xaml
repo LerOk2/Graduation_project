@@ -1,0 +1,873 @@
+﻿<Window x:Class="TransportApp.AdminWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Администратор" Height="882" Width="900" WindowState="Maximized" Background="#FF1D2033" FontWeight="Bold" FontSize="14" Icon="/2.png">
+    <Grid Margin="10,10,10,-6">
+        <Button x:Name="LogoutButton" Content="Выйти из аккаунта" Click="LogoutButton_Click" 
+        HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,-7,-1,0" 
+        MinWidth="150" MinHeight="30" Panel.ZIndex="122" Background="#FFA6B1E1" BorderBrush="#FF1D2033"/>
+        <TabControl x:Name="MainTabControl" SelectionChanged="MainTabControl_SelectionChanged" Margin="0,26,0,10" Background="#FF545C95" BorderBrush="#FF1D2033">
+            <TabItem Header="Добавить пользователя" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF">
+                <Grid Margin="10">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="289*"/>
+                        <ColumnDefinition Width="565*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <TextBlock Grid.Row="0" Text="Логин" Margin="0,0,0,5" Grid.ColumnSpan="2"/>
+                    <TextBox x:Name="LoginBox" Grid.Row="1" Margin="0,0,0,54" Background="#FFF4EEFF" BorderBrush="#FF545C95" SelectionBrush="#FF545C95" Grid.ColumnSpan="2"/>
+                    <TextBlock Grid.Row="1" Text="Пароль" Margin="0,24,0,11" Grid.ColumnSpan="2"/>
+                    <PasswordBox x:Name="PasswordBox" Grid.Row="1" Margin="0,48,0,5" Background="#FFF4EEFF" BorderBrush="#FF545C95" SelectionBrush="#FF545C95" Grid.ColumnSpan="2"/>
+                    <TextBlock Grid.Row="1" Text="Роль" Margin="0,73,0,6" Grid.RowSpan="4" Grid.ColumnSpan="2"/>
+                    <ComboBox x:Name="RoleComboBox" Grid.Row="4" Margin="0,20,0,-10" BorderBrush="#FF545C95" Grid.ColumnSpan="2">
+                        <ComboBox.Background>
+                            <LinearGradientBrush EndPoint="0,1">
+                                <GradientStop Color="#FFF0F0F0"/>
+                                <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                            </LinearGradientBrush>
+                        </ComboBox.Background>
+                        <ComboBoxItem Content="Кладовщик"/>
+                        <ComboBoxItem Content="Оператор"/>
+                        <ComboBoxItem Content="Менеджер"/>
+                        <ComboBoxItem Content="Логист"/>
+                        <ComboBoxItem Content="Бухгалтер"/>
+                        <ComboBoxItem Content="Администратор"/>
+                    </ComboBox>
+                    <Button Content="Добавить пользователя" Click="AddUser_Click" Grid.Row="4" Margin="0,67,0,-58" Height="26" Background="#FFA6B1E1" BorderBrush="#FFA6B1E1" Grid.ColumnSpan="2"/>
+                </Grid>
+
+            </TabItem>
+            <TabItem Header="Контрагенты" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF">
+                <TabControl Margin="10,0,10,0" Background="#FFA6B1E1" BorderBrush="#FF545C95" Height="696">
+                    <TabItem Header="Физ. лица" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF">
+                        <Grid Margin="10,0,10,0" Height="651">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="59*"/>
+                                <ColumnDefinition Width="355*"/>
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" MinHeight="30.62"/>
+                                <RowDefinition Height="200"/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10" Grid.ColumnSpan="2">
+                                <TextBlock VerticalAlignment="Center" Margin="0,0,5,0"><Run Language="ru-ru" Text="Поиск"/><Run Text=":"/></TextBlock>
+                                <TextBox x:Name="FilterIndividualsBox" Width="200" TextChanged="FilterIndividuals_TextChanged" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                            </StackPanel>
+                            <DataGrid x:Name="IndividualsGrid" Grid.Row="1" AutoGenerateColumns="False" Margin="0,0,0,10" Background="#FFCCD2EE" BorderBrush="#FFA6B1E1" Grid.ColumnSpan="2">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="ID" Binding="{Binding id}" Width="50"/>
+                                    <DataGridTextColumn Header="ФИО" Binding="{Binding fullname}" Width="*"/>
+                                    <DataGridTextColumn Header="Паспорт" Binding="{Binding passportnumber}" Width="100"/>
+                                    <DataGridTextColumn Header="Кем выдан" Binding="{Binding passportissuedby}" Width="*"/>
+                                    <DataGridTextColumn Header="Дата выдачи" Binding="{Binding passportissueddate, StringFormat={}{0:dd.MM.yyyy}}" Width="100"/>
+                                    <DataGridTextColumn Header="Дата рождения" Binding="{Binding birthdate, StringFormat={}{0:dd.MM.yyyy}}" Width="100"/>
+                                    <DataGridTextColumn Header="Телефон" Binding="{Binding phone}" Width="120"/>
+                                    <DataGridTextColumn Header="Email" Binding="{Binding email}" Width="*"/>
+                                    <DataGridTextColumn Header="Прописка" Binding="{Binding regestration_adress}" Width="*"/>
+                                    <DataGridTemplateColumn Header="Действия" Width="150">
+                                        <DataGridTemplateColumn.CellTemplate>
+                                            <DataTemplate>
+                                                <Button Content="Редактировать" Click="EditCounterparty_Click" Tag="{Binding id}" Background="#FFA6B1E1" BorderBrush="#FFCCD2EE"/>
+                                            </DataTemplate>
+                                        </DataGridTemplateColumn.CellTemplate>
+                                    </DataGridTemplateColumn>
+                                </DataGrid.Columns>
+                            </DataGrid>
+                            <StackPanel Grid.Row="2" Margin="0,0,0,5" Grid.ColumnSpan="2">
+                                <TextBlock Text="ФИО"/>
+                                <TextBox x:Name="FullNameBox" Margin="0,5,0,2" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <TextBlock Text="Паспорт номер"/>
+                                <TextBox x:Name="PassportNumberBox" Margin="0,5,0,2" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <TextBlock Text="Кем выдан"/>
+                                <TextBox x:Name="PassportIssuedByBox" Margin="0,5,0,2" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <TextBlock Text="Дата выдачи"/>
+                                <DatePicker x:Name="PassportIssuedDateBox" Margin="0,5,0,2" Background="#FF545C95" BorderBrush="#FF545C95"/>
+                                <TextBlock Text="Дата рождения"/>
+                                <DatePicker x:Name="BirthDateBox" Margin="0,5,0,1" BorderBrush="#FF545C95" Background="#FF545C95"/>
+                                <TextBlock Text="Телефон"/>
+                                <TextBox x:Name="PhoneBox" Margin="0,5,0,2" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <TextBlock Text="Почта"/>
+                                <TextBox x:Name="EmailBox" Margin="0,5,0,2" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <TextBlock Text="Адрес прописки"/>
+                                <TextBox x:Name="Regestration_adressBox" Margin="0,5,0,2" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <Button Content="Добавить физ. лицо" Click="AddIndividual_Click" Margin="0,10,0,5" Background="#FF545C95" BorderBrush="#FF545C95" Height="26"/>
+                            </StackPanel>
+                        </Grid>
+                    </TabItem>
+                    <TabItem Header="Юр. лица" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF">
+                        <Grid Margin="10">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition/>
+                                <ColumnDefinition Width="17*"/>
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="200"/>
+                                <RowDefinition Height="*"/>
+                            </Grid.RowDefinitions>
+                            <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10" Grid.ColumnSpan="2">
+                                <TextBlock VerticalAlignment="Center" Margin="0,0,5,0"><Run Language="ru-ru" Text="Поиск"/><Run Text=":"/></TextBlock>
+                                <TextBox x:Name="FilterOrganizationsBox" Width="200" TextChanged="FilterOrganizations_TextChanged" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                            </StackPanel>
+                            <DataGrid x:Name="OrganizationsGrid" Grid.Row="1" AutoGenerateColumns="False" Margin="0,0,0,10" Background="#FFCCD2EE" BorderBrush="#FFA6B1E1" Grid.ColumnSpan="2">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="ID" Binding="{Binding id}" Width="50"/>
+                                    <DataGridTextColumn Header="Организация" Binding="{Binding organizationname}" Width="*"/>
+                                    <DataGridTextColumn Header="УНП" Binding="{Binding unp}" Width="100"/>
+                                    <DataGridTextColumn Header="Юр. адрес" Binding="{Binding legaladdress}" Width="*"/>
+                                    <DataGridTextColumn Header="Контактное лицо" Binding="{Binding contactperson}" Width="*"/>
+                                    <DataGridTextColumn Header="№ договора" Binding="{Binding contractnumber}" Width="100"/>
+                                    <DataGridTextColumn Header="Телефон" Binding="{Binding phone}" Width="120"/>
+                                    <DataGridTextColumn Header="Email" Binding="{Binding email}" Width="*"/>
+                                    <DataGridTemplateColumn Header="Действия" Width="150">
+                                        <DataGridTemplateColumn.CellTemplate>
+                                            <DataTemplate>
+                                                <Button Content="Редактировать" Click="EditCounterparty_Click" Tag="{Binding id}" Background="#FFA6B1E1" BorderBrush="#FFCCD2EE"/>
+                                            </DataTemplate>
+                                        </DataGridTemplateColumn.CellTemplate>
+                                    </DataGridTemplateColumn>
+                                </DataGrid.Columns>
+                            </DataGrid>
+                            <StackPanel Grid.Row="2" Grid.ColumnSpan="2">
+                                <TextBlock Text="Организация"/>
+                                <TextBox x:Name="OrganizationNameBox" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <TextBlock Text="УНП"/>
+                                <TextBox x:Name="UNPBox" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <TextBlock Text="Юридический адрес"/>
+                                <TextBox x:Name="LegalAddressBox" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <TextBlock Text="Контактное лицо"/>
+                                <TextBox x:Name="ContactPersonBox" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <TextBlock Text="№ договора"/>
+                                <TextBox x:Name="ContractNumberBox" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <TextBlock Text="Телефон"/>
+                                <TextBox x:Name="OrgPhoneBox" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <TextBlock Text="Почта"/>
+                                <TextBox x:Name="OrgEmailBox" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <Button Content="Добавить юр. лицо" Click="AddOrganization_Click" Margin="0,10,0,0" Background="#FF545C95" BorderBrush="#FF545C95" Height="26"/>
+                            </StackPanel>
+                        </Grid>
+                    </TabItem>
+                </TabControl>
+            </TabItem>
+            <TabItem Header="Оформить перевозку" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF">
+                <Grid Margin="10">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <!-- Маркировки -->
+                        <RowDefinition Height="Auto"/>
+                        <!-- Отправитель -->
+                        <RowDefinition Height="Auto"/>
+                        <!-- Терминал отправления -->
+                        <RowDefinition Height="Auto"/>
+                        <!-- Описание груза -->
+                        <RowDefinition Height="Auto"/>
+                        <!-- Получатель -->
+                        <RowDefinition Height="Auto"/>
+                        <!-- Терминал назначения -->
+                        <RowDefinition Height="Auto"/>
+                        <!-- Вес -->
+                        <RowDefinition Height="Auto"/>
+                        <!-- Объем -->
+                        <RowDefinition Height="Auto"/>
+                        <!-- Упаковка -->
+                        <RowDefinition Height="Auto"/>
+                        <!-- Страховка -->
+                        <RowDefinition Height="Auto"/>
+                        <!-- Стоимость -->
+                        <RowDefinition Height="Auto"/>
+                        <!-- Машина -->
+                        <RowDefinition Height="Auto"/>
+                        <!-- Водитель -->
+                        <RowDefinition Height="Auto"/>
+                        <!-- Кнопка -->
+                    </Grid.RowDefinitions>
+
+                    <!-- Маркировки -->
+                    <TextBlock Grid.Row="0" Grid.Column="0" Text="Маркировки" Margin="-5,5,5,5"/>
+                    <DataGrid x:Name="MarkingGrid" Grid.Row="0" Grid.Column="1" Margin="0,5" Height="120"
+                  AutoGenerateColumns="False" SelectionMode="Extended"
+                  SelectionChanged="MarkingGrid_SelectionChanged" Background="#FFCCD2EE" BorderBrush="#FF545C95">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Маркировка" Binding="{Binding markingid}" Width="200"/>
+                            <DataGridTextColumn Header="Статус" Binding="{Binding status}" Width="100"/>
+                            <DataGridTextColumn Header="Вес (кг)" Binding="{Binding weight}" Width="100"/>
+                            <DataGridTextColumn Header="Объём (м³)" Binding="{Binding places}" Width="100"/>
+                            <DataGridTextColumn Header="Примечание" Binding="{Binding notes}" Width="500"/>
+                            <DataGridTextColumn Header="Терминал" Binding="{Binding Terminal.name}" Width="*"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+
+                    <!-- Отправитель -->
+                    <TextBlock Grid.Row="1" Grid.Column="0" Text="Отправитель" Margin="-5,5,5,5"/>
+                    <ComboBox x:Name="SenderBox" Grid.Row="1" Grid.Column="1" Margin="0,5" SelectionChanged="SenderBox_SelectionChanged" BorderBrush="#FF545C95">
+                        <ComboBox.Background>
+                            <LinearGradientBrush EndPoint="0,1">
+                                <GradientStop Color="#FFF0F0F0"/>
+                                <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                            </LinearGradientBrush>
+                        </ComboBox.Background>
+                    </ComboBox>
+
+                    <!-- Терминал отправления -->
+                    <TextBlock Grid.Row="2" Grid.Column="0" Margin="-5,5,5,5"><Run Text="Терминал "/><LineBreak/><Run Text="отправления"/></TextBlock>
+                    <ComboBox x:Name="DepartureTerminalBox" Grid.Row="2" Grid.Column="1" Margin="0,5" BorderBrush="#FF545C95">
+                        <ComboBox.Background>
+                            <LinearGradientBrush EndPoint="0,1">
+                                <GradientStop Color="#FFF0F0F0"/>
+                                <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                            </LinearGradientBrush>
+                        </ComboBox.Background>
+                    </ComboBox>
+
+                    <!-- Описание груза -->
+                    <TextBlock Grid.Row="3" Grid.Column="0" Margin="-5,5,5,5"><Run Text="Описание "/><LineBreak/><Run Text="груза"/></TextBlock>
+                    <TextBox x:Name="DescriptionBox" Grid.Row="3" Grid.Column="1" Margin="0,5" Background="#FFF4EEFF" BorderBrush="#FF545C95" SelectionBrush="#FF545C95"/>
+
+                    <!-- Получатель -->
+                    <TextBlock Grid.Row="4" Grid.Column="0" Text="Получатель" Margin="-5,5,5,5"/>
+                    <ComboBox x:Name="ReceiverBox" Grid.Row="4" Grid.Column="1" Margin="0,5" BorderBrush="#FF545C95">
+                        <ComboBox.Background>
+                            <LinearGradientBrush EndPoint="0,1">
+                                <GradientStop Color="#FFF0F0F0"/>
+                                <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                            </LinearGradientBrush>
+                        </ComboBox.Background>
+                    </ComboBox>
+
+                    <!-- Терминал назначения -->
+                    <TextBlock Grid.Row="5" Grid.Column="0" Margin="-5,5,5,5"><Run Text="Терминал "/><LineBreak/><Run Text="назначения"/></TextBlock>
+                    <ComboBox x:Name="DestinationTerminalBox" Grid.Row="5" Grid.Column="1" Margin="0,5" BorderBrush="#FF545C95">
+                        <ComboBox.Background>
+                            <LinearGradientBrush EndPoint="0,1">
+                                <GradientStop Color="#FFF0F0F0"/>
+                                <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                            </LinearGradientBrush>
+                        </ComboBox.Background>
+                    </ComboBox>
+
+                    <!-- Вес -->
+                    <TextBlock Grid.Row="6" Grid.Column="0" Text="Вес (кг)" Margin="-5,5,5,5"/>
+                    <TextBox x:Name="WeightBox" Grid.Row="6" Grid.Column="1" Margin="0,5" IsReadOnly="True" Background="#FFF4EEFF" BorderBrush="#FF545C95" SelectionBrush="#FF545C95"/>
+
+                    <!-- Объем -->
+                    <TextBlock Grid.Row="7" Grid.Column="0" Text="Объем (м³)" Margin="-5,5,5,5"/>
+                    <TextBox x:Name="VolumeBox" Grid.Row="7" Grid.Column="1" Margin="0,5" IsReadOnly="True" Background="#FFF4EEFF" BorderBrush="#FF545C95" SelectionBrush="#FF545C95"/>
+
+                    <!-- Упаковка -->
+                    <TextBlock Grid.Row="8" Grid.Column="0" Text="Упаковка" Margin="-5,5,5,5"/>
+                    <ComboBox x:Name="PackagingBox" Grid.Row="8" Grid.Column="1" Margin="0,5" BorderBrush="#FF545C95">
+                        <ComboBox.Background>
+                            <LinearGradientBrush EndPoint="0,1">
+                                <GradientStop Color="#FFF0F0F0"/>
+                                <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                            </LinearGradientBrush>
+                        </ComboBox.Background>
+                    </ComboBox>
+
+                    <!-- Страховка -->
+                    <TextBlock Grid.Row="9" Grid.Column="0" Text="Страховка" Margin="-5,5,5,5"/>
+                    <ComboBox x:Name="InsuranceBox" Grid.Row="9" Grid.Column="1" Margin="0,5" BorderBrush="#FF545C95">
+                        <ComboBox.Background>
+                            <LinearGradientBrush EndPoint="0,1">
+                                <GradientStop Color="#FFF0F0F0"/>
+                                <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                            </LinearGradientBrush>
+                        </ComboBox.Background>
+                    </ComboBox>
+
+                    <!-- Стоимость -->
+                    <TextBlock Grid.Row="10" Grid.Column="0" Text="Стоимость" Margin="-5,5,5,5"/>
+                    <TextBox x:Name="CostBox" Grid.Row="10" Grid.Column="1" Margin="0,5" Background="#FFF4EEFF" BorderBrush="#FF545C95" SelectionBrush="#FF545C95"/>
+
+
+
+                    <!-- Кнопка -->
+                    <Button Grid.Row="13" Grid.Column="1" Content="Оформить перевозку" Click="CreateTransport_Click" Margin="0,10" Background="#FFA6B1E1" BorderBrush="#FFA6B1E1" Height="26"/>
+                </Grid>
+            </TabItem>
+            <TabItem Header="Список оформленных грузов" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="200"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    <DataGrid x:Name="TransportsGrid" AutoGenerateColumns="False" Grid.RowSpan="2" Background="#FFCCD2EE" BorderBrush="#FF545C95">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="ID" Binding="{Binding id}" Width="50"/>
+                            <DataGridTextColumn Header="Маркировка" Binding="{Binding markingid}" Width="*"/>
+                            <DataGridTextColumn Header="Отправитель" Binding="{Binding SenderDisplayName}" Width="*"/>
+                            <DataGridTextColumn Header="Получатель" Binding="{Binding ReceiverDisplayName}" Width="*"/>
+                            <DataGridTextColumn Header="Терминал отправления" Binding="{Binding DepartureTerminalName}" Width="*"/>
+                            <DataGridTextColumn Header="Терминал назначения" Binding="{Binding DestinationTerminalName}" Width="*"/>
+                            <DataGridTextColumn Header="Вес (кг)" Binding="{Binding weight}" Width="100"/>
+                            <DataGridTextColumn Header="Объем (м³)" Binding="{Binding volume}" Width="100"/>
+                            <DataGridTextColumn Header="Стоимость" Binding="{Binding cost}" Width="100"/>
+                            <DataGridTextColumn Header="Статус" Binding="{Binding CargoStatus}" Width="120"/>
+                            <DataGridTemplateColumn Header="Действия" Width="150">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Button Content="Создать м/л" Click="CreateWaybill_Click" Tag="{Binding id}" Background="#FFA6B1E1" BorderBrush="#FFCCD2EE"/>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </TabItem>
+            <TabItem Header="Создать маршрутный лист" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="200"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    <DataGrid x:Name="WaybillsGrid" AutoGenerateColumns="False" Margin="0,0,0,28" Background="#FFCCD2EE" BorderBrush="#FF545C95">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="ID" Binding="{Binding id}" Width="50"/>
+                            <DataGridTextColumn Header="Маркировка" Binding="{Binding markingid}" Width="150"/>
+                            <DataGridTextColumn Header="Номер м/л" Binding="{Binding waybillnumber}" Width="100"/>
+                            <DataGridTextColumn Header="Машина" Binding="{Binding Car.name}" Width="250"/>
+                            <DataGridTextColumn Header="Водитель" Binding="{Binding Driver.name}" Width="250"/>
+                            <DataGridTextColumn Header="Дата отправки" Binding="{Binding departuredate}" Width="150"/>
+                            <DataGridTextColumn Header="Дата прибытия" Binding="{Binding arrivaldate}" Width="150"/>
+                            <DataGridTextColumn Header="Примечания" Binding="{Binding notes}" Width="*"/>
+                            <DataGridTemplateColumn Header="Действия" Width="150">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Button Content="Завершить рейс" Click="CompleteWaybill_Click" Tag="{Binding id}" Background="#FFA6B1E1" BorderBrush="#FFCCD2EE"/>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                    <StackPanel Margin="0,176,0,-22" Grid.RowSpan="2">
+                        <TextBlock Text="Маркировка"/>
+                        <ComboBox x:Name="MarkingComboBox" Margin="0,5,0,10" 
+                      DisplayMemberPath="markingid" 
+                      SelectedValuePath="markingid" 
+                      SelectionChanged="MarkingComboBox_SelectionChanged" BorderBrush="#FF545C95">
+                            <ComboBox.Background>
+                                <LinearGradientBrush EndPoint="0,1">
+                                    <GradientStop Color="#FFF0F0F0"/>
+                                    <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                                </LinearGradientBrush>
+                            </ComboBox.Background>
+                        </ComboBox>
+                        <TextBlock Text="Номер маршрутного листа"/>
+                        <TextBox x:Name="WaybillNumberBox" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                        <TextBlock Text="Машина"/>
+                        <ComboBox x:Name="CarComboBox" SelectionChanged="CarComboBox_SelectionChanged" BorderBrush="#FF545C95" >
+                            <ComboBox.Background>
+                                <LinearGradientBrush EndPoint="0,1">
+                                    <GradientStop Color="#FFF0F0F0"/>
+                                    <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                                </LinearGradientBrush>
+                            </ComboBox.Background>
+                        </ComboBox>
+                        <TextBlock Text="Водитель"/>
+                        <TextBlock x:Name="DriverInfoTextBlock" FontWeight="Bold" Margin="0,5" Background="#FFF4EEFF"/>
+                        <TextBlock Text="Маршрут"/>
+                        <TextBlock x:Name="RouteInfoTextBlock" FontWeight="Bold" Margin="0,5" Background="#FFF4EEFF"/>
+                        <TextBlock Text="Расписание"/>
+                        <TextBlock x:Name="ScheduleInfoTextBlock" FontStyle="Italic" Margin="0,5" Background="#FFF4EEFF"/>
+                        <TextBlock Text="Дата отправки"/>
+                        <DatePicker x:Name="DepartureDatePicker" Margin="0,5,0,10" Background="#FFCCD2EE" BorderBrush="#FFCCD2EE"/>
+                        <TextBlock Text="Дата прибытия"/>
+                        <DatePicker x:Name="ArrivalDatePicker" Margin="0,5,0,10" Background="#FFCCD2EE" BorderBrush="#FFCCD2EE"/>
+                        <TextBlock Text="Примечания"/>
+                        <TextBox x:Name="NotesBox" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                        <Button Content="Создать маршрутный лист" Click="CreateWaybill_Click" Margin="0,10" Background="#FFA6B1E1" BorderBrush="#FFA6B1E1" Height="26"/>
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+            <TabItem Header="Акты выполненных работ" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="200"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    <DataGrid x:Name="WorkActsGrid" AutoGenerateColumns="False" Margin="0,0,0,10" Background="#FFCCD2EE" BorderBrush="#FF545C95">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="ID" Binding="{Binding id}" Width="50"/>
+                            <DataGridTextColumn Header="Маркировка" Binding="{Binding TransportMarking}" Width="150"/>
+                            <DataGridTextColumn Header="Юр. лицо" Binding="{Binding Counterparty}" Width="500"/>
+                            <DataGridTextColumn Header="Номер акта" Binding="{Binding actnumber}" Width="150"/>
+                            <DataGridTextColumn Header="Дата акта" Binding="{Binding actdate}" Width="150"/>
+                            <DataGridTextColumn Header="Стоимость перевозки" Binding="{Binding TransportCost}" Width="150"/>
+                            <DataGridTextColumn Header="Дата получения" Binding="{Binding ArrivalDate}" Width="150"/>
+                            <DataGridTextColumn Header="Статус груза" Binding="{Binding CargoStatuses}" Width="*"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                    <StackPanel Grid.Row="1">
+                        <TextBlock Text="Маркировка"/>
+                        <ComboBox x:Name="WorkActTransportBox" Margin="0,5,0,10" DisplayMemberPath="id" SelectedValuePath="id" BorderBrush="#FF545C95">
+                            <ComboBox.Background>
+                                <LinearGradientBrush EndPoint="0,1">
+                                    <GradientStop Color="#FFF0F0F0"/>
+                                    <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                                </LinearGradientBrush>
+                            </ComboBox.Background>
+                        </ComboBox>
+                        <TextBlock Text="Юр. лицо"/>
+                        <ComboBox x:Name="WorkActCounterpartyBox" Margin="0,5,0,10" DisplayMemberPath="organizationname" SelectedValuePath="id" BorderBrush="#FF545C95">
+                            <ComboBox.Background>
+                                <LinearGradientBrush EndPoint="0,1">
+                                    <GradientStop Color="#FFF0F0F0"/>
+                                    <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                                </LinearGradientBrush>
+                            </ComboBox.Background>
+                        </ComboBox>
+                        <TextBlock Text="Номер акта"/>
+                        <TextBox x:Name="WorkActNumberBox" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                        <TextBlock Text="Дата акта"/>
+                        <DatePicker x:Name="WorkActDateBox" Margin="0,5,0,10" Background="#FFCCD2EE" BorderBrush="#FFCCD2EE"/>
+
+
+                        <Button Content="Добавить акт" Click="AddWorkAct_Click" Margin="0,10,0,0" BorderBrush="#FFA6B1E1" Background="#FFA6B1E1" Height="26"/>
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+            <TabItem Header="Акты приема-передачи груза" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="200"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    <DataGrid x:Name="TransferActsGrid" AutoGenerateColumns="False" Margin="0,0,0,10" Background="#FFCCD2EE" BorderBrush="#FF545C95">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="ID" Binding="{Binding id}" Width="50"/>
+                            <DataGridTextColumn Header="Маркировка" Binding="{Binding TransportMarking}" Width="150"/>
+                            <DataGridTextColumn Header="Физ. лицо" Binding="{Binding Counterparty}" Width="550"/>
+                            <DataGridTextColumn Header="Номер акта" Binding="{Binding actnumber}" Width="100"/>
+                            <DataGridTextColumn Header="Дата акта" Binding="{Binding actdate}" Width="150"/>
+                            <DataGridTextColumn Header="Стоимость перевозки" Binding="{Binding TransportCost}" Width="150"/>
+                            <DataGridTextColumn Header="Дата получения" Binding="{Binding ArrivalDate}" Width="150"/>
+                            <DataGridTextColumn Header="Статус груза" Binding="{Binding CargoStatuses}" Width="*"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                    <StackPanel Grid.Row="1">
+                        <TextBlock Text="Маркировка"/>
+                        <ComboBox x:Name="TransferActTransportBox" Margin="0,5,0,10" DisplayMemberPath="id" SelectedValuePath="id" BorderBrush="#FF545C95">
+                            <ComboBox.Background>
+                                <LinearGradientBrush EndPoint="0,1">
+                                    <GradientStop Color="#FFF0F0F0"/>
+                                    <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                                </LinearGradientBrush>
+                            </ComboBox.Background>
+                        </ComboBox>
+                        <TextBlock Text="Физ. лицо"/>
+                        <ComboBox x:Name="TransferActCounterpartyBox" Margin="0,5,0,10" DisplayMemberPath="fullname" SelectedValuePath="id" BorderBrush="#FF545C95">
+                            <ComboBox.Background>
+                                <LinearGradientBrush EndPoint="0,1">
+                                    <GradientStop Color="#FFF0F0F0"/>
+                                    <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                                </LinearGradientBrush>
+                            </ComboBox.Background>
+                        </ComboBox>
+                        <TextBlock Text="Номер акта"/>
+                        <TextBox x:Name="TransferActNumberBox" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                        <TextBlock Text="Дата акта"/>
+                        <DatePicker x:Name="TransferActDateBox" Margin="0,5,0,10" BorderBrush="#FFCCD2EE" Background="#FFCCD2EE"/>
+                        <Button Content="Добавить акт" Click="AddTransferAct_Click" Margin="0,10,0,0" Background="#FFA6B1E1" BorderBrush="#FFA6B1E1" Height="26"/>
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+            <TabItem Header="Договоры с юр. лицами" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="200"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    <DataGrid x:Name="ContractsGrid" AutoGenerateColumns="False" Margin="0,0,0,10" Background="#FFCCD2EE" BorderBrush="#FF545C95">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="ID" Binding="{Binding id}" Width="50"/>
+                            <DataGridTextColumn Header="Юр. лицо" Binding="{Binding Counterparty.organizationname}" Width="*"/>
+                            <DataGridTextColumn Header="Номер договора" Binding="{Binding contractnumber}" Width="100"/>
+                            <DataGridTextColumn Header="Дата договора" Binding="{Binding contractdate, StringFormat={}{0:dd.MM.yyyy}}" Width="100"/>
+                            <DataGridTextColumn Header="Заметки" Binding="{Binding description}" Width="*"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                    <StackPanel Grid.Row="1">
+                        <TextBlock Text="Юр. лицо"/>
+                        <ComboBox x:Name="ContractCounterpartyBox" Margin="0,5,0,10" DisplayMemberPath="organizationname" SelectedValuePath="id" BorderBrush="#FF545C95">
+                            <ComboBox.Background>
+                                <LinearGradientBrush EndPoint="0,1">
+                                    <GradientStop Color="#FFF0F0F0"/>
+                                    <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                                </LinearGradientBrush>
+                            </ComboBox.Background>
+                        </ComboBox>
+                        <TextBlock Text="Номер договора"/>
+                        <TextBox x:Name="ContractNumberBox_" Margin="0,5,0,10" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                        <TextBlock Text="Дата договора"/>
+                        <DatePicker x:Name="ContractDateBox" Margin="0,5,0,10" Background="#FFCCD2EE" BorderBrush="#FFCCD2EE"/>
+                        <TextBlock Text="Заметки"/>
+                        <TextBox x:Name="ContractDescriptionBox" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                        <Button Content="Добавить договор" Click="AddContract_Click" Margin="0,10,0,0" BorderBrush="#FFA6B1E1" Background="#FFA6B1E1" Height="26"/>
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+            <TabItem Header="Справочники" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF">
+                <TabControl Margin="10" Background="#FFA6B1E1" BorderBrush="#FF545C95">
+                    <TabItem Header="Тарифы перевозки" BorderBrush="#FFF4EEFF">
+                        <TabItem.Background>
+                            <LinearGradientBrush EndPoint="0,1">
+                                <GradientStop Color="#FFF0F0F0"/>
+                                <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                            </LinearGradientBrush>
+                        </TabItem.Background>
+                        <Grid Margin="10">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="200"/>
+                                <RowDefinition Height="*"/>
+                            </Grid.RowDefinitions>
+                            <DataGrid x:Name="TariffsGrid" AutoGenerateColumns="False" Margin="0,0,0,266" Background="#FFCCD2EE" BorderBrush="#FFA6B1E1" Grid.RowSpan="2">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="ID" Binding="{Binding id}" Width="50"/>
+                                    <DataGridTextColumn Header="Название" Binding="{Binding name}" Width="*"/>
+                                    <DataGridTextColumn Header="Цена" Binding="{Binding price}" Width="100"/>
+                                </DataGrid.Columns>
+                            </DataGrid>
+                            <StackPanel Grid.Row="1" Margin="0,175,0,0">
+                                <TextBlock Text="Название тарифа"/>
+                                <TextBox x:Name="TariffNameBox" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <TextBlock Text="Цена"/>
+                                <TextBox x:Name="TariffPriceBox" Margin="0,5,0,10" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <Button Content="Добавить тариф" Click="AddTariff_Click" Margin="0,10,0,0" Background="#FF545C95" BorderBrush="#FF545C95" Height="26"/>
+                            </StackPanel>
+                        </Grid>
+                    </TabItem>
+                    <TabItem Header="Упаковка" BorderBrush="#FFF4EEFF">
+                        <TabItem.Background>
+                            <LinearGradientBrush EndPoint="0,1">
+                                <GradientStop Color="#FFF0F0F0"/>
+                                <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                            </LinearGradientBrush>
+                        </TabItem.Background>
+                        <Grid Margin="10">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="200"/>
+                                <RowDefinition Height="*"/>
+                            </Grid.RowDefinitions>
+                            <DataGrid x:Name="PackagingsGrid" AutoGenerateColumns="False" Margin="0,0,0,304" Background="#FFCCD2EE" BorderBrush="#FFA6B1E1" Grid.RowSpan="2">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="ID" Binding="{Binding id}" Width="50"/>
+                                    <DataGridTextColumn Header="Название" Binding="{Binding name}" Width="*"/>
+                                    <DataGridTextColumn Header="Цена" Binding="{Binding price}" Width="100"/>
+                                </DataGrid.Columns>
+                            </DataGrid>
+                            <StackPanel Grid.Row="1" Margin="0,137,0,3">
+                                <TextBlock Text="Название упаковки"/>
+                                <TextBox x:Name="PackagingNameBox" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <TextBlock Text="Цена"/>
+                                <TextBox x:Name="PackagingPriceBox" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <Button Content="Добавить упаковку" Click="AddPackaging_Click" Margin="0,10,0,0" Background="#FF545C95" BorderBrush="#FF545C95" Height="26"/>
+                            </StackPanel>
+                        </Grid>
+                    </TabItem>
+                    <TabItem Header="Страховка" BorderBrush="#FFF4EEFF">
+                        <TabItem.Background>
+                            <LinearGradientBrush EndPoint="0,1">
+                                <GradientStop Color="#FFF0F0F0"/>
+                                <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                            </LinearGradientBrush>
+                        </TabItem.Background>
+                        <Grid Margin="10">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="200"/>
+                                <RowDefinition Height="*"/>
+                            </Grid.RowDefinitions>
+                            <DataGrid x:Name="InsurancesGrid" AutoGenerateColumns="False" Margin="0,0,0,10" Background="#FFCCD2EE" BorderBrush="#FFA6B1E1">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="ID" Binding="{Binding id}" Width="50"/>
+                                    <DataGridTextColumn Header="Название" Binding="{Binding name}" Width="*"/>
+                                    <DataGridTextColumn Header="Цена" Binding="{Binding price}" Width="100"/>
+                                </DataGrid.Columns>
+                            </DataGrid>
+                            <StackPanel Grid.Row="1">
+                                <TextBlock Text="Название страховки"/>
+                                <TextBox x:Name="InsuranceNameBox" Margin="0,5,0,10" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <TextBlock Text="Цена"/>
+                                <TextBox x:Name="InsurancePriceBox" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <Button Content="Добавить страховку" Click="AddInsurance_Click" Margin="0,10,0,0" BorderBrush="#FF545C95" Background="#FF545C95" Height="26"/>
+                            </StackPanel>
+                        </Grid>
+                    </TabItem>
+                    <TabItem Header="Машины" BorderBrush="#FFF4EEFF">
+                        <TabItem.Background>
+                            <LinearGradientBrush EndPoint="0,1">
+                                <GradientStop Color="#FFF0F0F0"/>
+                                <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                            </LinearGradientBrush>
+                        </TabItem.Background>
+                        <Grid Margin="10">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="200"/>
+                                <RowDefinition Height="*"/>
+                            </Grid.RowDefinitions>
+                            <DataGrid x:Name="CarsGrid" AutoGenerateColumns="False" Margin="0,0,0,158" Background="#FFCCD2EE" BorderBrush="#FFA6B1E1" Grid.RowSpan="2">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="ID" Binding="{Binding id}" Width="50"/>
+                                    <DataGridTextColumn Header="Название" Binding="{Binding name}" Width="*"/>
+                                    <DataGridTextColumn Header="Грузоподъёмность" Binding="{Binding capacity}" Width="120"/>
+                                </DataGrid.Columns>
+                            </DataGrid>
+                            <StackPanel Grid.Row="1" Margin="0,280,0,0">
+                                <TextBlock Text="Название машины"/>
+                                <TextBox x:Name="CarNameBox" Margin="0,5,0,10" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <TextBlock Text="Грузоподъёмность (кг)"/>
+                                <TextBox x:Name="CarCapacityBox" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+                                <Button Content="Добавить машину" Click="AddCar_Click" Margin="0,10,0,0" Background="#FF545C95" BorderBrush="#FF545C95" Height="26"/>
+                            </StackPanel>
+                        </Grid>
+                    </TabItem>
+
+                    <!-- ВОДИТЕЛИ -->
+                    <TabItem Header="Водители" BorderBrush="#FFF4EEFF">
+                        <TabItem.Background>
+                            <LinearGradientBrush EndPoint="0,1">
+                                <GradientStop Color="#FFF0F0F0"/>
+                                <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                            </LinearGradientBrush>
+                        </TabItem.Background>
+                        <Grid Margin="10">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="200"/>
+                                <RowDefinition Height="*"/>
+                            </Grid.RowDefinitions>
+                            <DataGrid x:Name="DriversGrid" AutoGenerateColumns="False" Margin="0,0,0,98" Background="#FFCCD2EE" BorderBrush="#FFA6B1E1" Grid.RowSpan="2">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="ID" Binding="{Binding id}" Width="50"/>
+                                    <DataGridTextColumn Header="ФИО" Binding="{Binding name}" Width="*"/>
+                                </DataGrid.Columns>
+                            </DataGrid>
+                            <StackPanel Grid.Row="1" Margin="0,340,0,0">
+                                <TextBlock Text="ФИО водителя"/>
+                                <TextBox x:Name="DriverNameBox" Margin="0,5,0,10" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF" SelectionBrush="#FF545C95"/>
+
+                                <Button Content="Добавить водителя" Click="AddDriver_Click" Margin="0,10,0,0" Background="#FF545C95" BorderBrush="#FF545C95" Height="26"/>
+                            </StackPanel>
+                        </Grid>
+                    </TabItem>
+
+                    <!-- НАЗНАЧЕНИЕ ВОДИТЕЛЕЙ НА МАШИНЫ -->
+                    <TabItem Header="Машины ↔ Водители" BorderBrush="#FFF4EEFF">
+                        <TabItem.Background>
+                            <LinearGradientBrush EndPoint="0,1">
+                                <GradientStop Color="#FFF0F0F0"/>
+                                <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                            </LinearGradientBrush>
+                        </TabItem.Background>
+                        <Grid Margin="10">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="*"/>
+                                <RowDefinition Height="Auto"/>
+                            </Grid.RowDefinitions>
+
+                            <!-- Форма назначения -->
+                            <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10">
+                                <ComboBox x:Name="AssignCarBox" Width="200" Margin="0,0,10,0" DisplayMemberPath="name" SelectedValuePath="id" BorderBrush="#FFA6B1E1">
+                                    <ComboBox.Background>
+                                        <LinearGradientBrush EndPoint="0,1">
+                                            <GradientStop Color="#FFF0F0F0"/>
+                                            <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                                        </LinearGradientBrush>
+                                    </ComboBox.Background>
+                                </ComboBox>
+                                <ComboBox x:Name="AssignDriverBox" Width="200" Margin="0,0,10,0" DisplayMemberPath="name" SelectedValuePath="id" BorderBrush="#FFA6B1E1">
+                                    <ComboBox.Background>
+                                        <LinearGradientBrush EndPoint="0,1">
+                                            <GradientStop Color="#FFF0F0F0"/>
+                                            <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                                        </LinearGradientBrush>
+                                    </ComboBox.Background>
+                                </ComboBox>
+                                <TextBlock Text="Маршрут" Width="71"/>
+                                <TextBox x:Name="RouteBox" Width="219" Margin="0,0,10,0" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FFA6B1E1" />
+                                <TextBlock Text="Расписание" Width="87"/>
+                                <TextBox x:Name="ScheduleBox" Width="219" Margin="0,0,10,0" Background="#FFF4EEFF" BorderBrush="#FFF4EEFF" SelectionBrush="#FFA6B1E1"/>
+                                <Button Content="Назначить" Click="AssignDriverToCar_Click" Margin="0,0,10,0" Width="132" Background="#FF545C95" BorderBrush="#FF545C95"/>
+                            </StackPanel>
+
+                            <!-- Список назначений -->
+                            <DataGrid x:Name="AssignmentsGrid" Grid.Row="1" AutoGenerateColumns="False" CanUserAddRows="False" Background="#FFCCD2EE" BorderBrush="#FFA6B1E1">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="Машина" Binding="{Binding Car.name}" Width="*"/>
+                                    <DataGridTextColumn Header="Водитель" Binding="{Binding Driver.name}" Width="*"/>
+                                    <DataGridTextColumn Header="Маршрут" Binding="{Binding route}" Width="*"/>
+                                    <DataGridTextColumn Header="Расписание" Binding="{Binding schedule}" Width="*"/>
+                                    <DataGridTemplateColumn Header="Удалить">
+                                        <DataGridTemplateColumn.CellTemplate>
+                                            <DataTemplate>
+                                                <Button Content="X" Tag="{Binding id}" Click="RemoveAssignment_Click" Foreground="#FF1D2033" Background="#FFA6B1E1" BorderBrush="#FFCCD2EE"/>
+                                            </DataTemplate>
+                                        </DataGridTemplateColumn.CellTemplate>
+                                    </DataGridTemplateColumn>
+                                </DataGrid.Columns>
+                            </DataGrid>
+                        </Grid>
+                    </TabItem>
+                </TabControl>
+            </TabItem>
+            <TabItem Header="Калькулятор стоимости" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF">
+                <Grid Margin="10">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" MinWidth="80"/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <TextBlock Grid.Row="0" Grid.Column="0" Text="Тариф" Margin="0,5,0,5"/>
+                    <ComboBox x:Name="CalcTariffBox" Grid.Row="0" Grid.Column="1" Margin="0,5,0,5" BorderBrush="#FF545C95">
+                        <ComboBox.Background>
+                            <LinearGradientBrush EndPoint="0,1">
+                                <GradientStop Color="#FFF0F0F0"/>
+                                <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                            </LinearGradientBrush>
+                        </ComboBox.Background>
+                    </ComboBox>
+                    <TextBlock Grid.Row="1" Grid.Column="0" Text="Вес (кг)" Margin="0,5,0,5"/>
+                    <TextBox x:Name="CalcWeightBox" Grid.Row="1" Grid.Column="1" Margin="0,5,0,5" Background="#FFF4EEFF" BorderBrush="#FF545C95" SelectionBrush="#FF545C95"/>
+                    <TextBlock Grid.Row="2" Grid.Column="0" Text="Объем (м³)" Margin="0,5,0,5"/>
+                    <TextBox x:Name="CalcVolumeBox" Grid.Row="2" Grid.Column="1" Margin="0,5,0,5" Background="#FFF4EEFF" BorderBrush="#FF545C95" SelectionBrush="#FF545C95"/>
+                    <TextBlock Grid.Row="3" Grid.Column="0" Text="Упаковка" Margin="0,5,0,5"/>
+                    <ComboBox x:Name="CalcPackagingBox" Grid.Row="3" Grid.Column="1" Margin="0,5,0,5" BorderBrush="#FF545C95">
+                        <ComboBox.Background>
+                            <LinearGradientBrush EndPoint="0,1">
+                                <GradientStop Color="#FFF0F0F0"/>
+                                <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                            </LinearGradientBrush>
+                        </ComboBox.Background>
+                    </ComboBox>
+                    <TextBlock Grid.Row="4" Grid.Column="0" Text="Страховка" Margin="0,5,0,5"/>
+                    <ComboBox x:Name="CalcInsuranceBox" Grid.Row="4" Grid.Column="1" Margin="0,5,0,5" BorderBrush="#FF545C95">
+                        <ComboBox.Background>
+                            <LinearGradientBrush EndPoint="0,1">
+                                <GradientStop Color="#FFF0F0F0"/>
+                                <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                            </LinearGradientBrush>
+                        </ComboBox.Background>
+                    </ComboBox>
+                    <TextBlock Grid.Row="5" Grid.Column="0" Text="Стоимость" Margin="0,5,0,5"/>
+                    <TextBox x:Name="CalcCostBox" Grid.Row="5" Grid.Column="1" Margin="0,5,0,5" IsReadOnly="True" Background="#FFF4EEFF" BorderBrush="#FF545C95" SelectionBrush="#FF545C95"/>
+                    <Button Grid.Row="6" Content="Рассчитать" Click="CalculateCost_Click" Margin="0,10,0,-36" Background="#FFA6B1E1" BorderBrush="#FFA6B1E1" Grid.Column="1"/>
+                </Grid>
+            </TabItem>
+            <TabItem Header="Мониторинг" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="537"/>
+                        <RowDefinition/>
+                    </Grid.RowDefinitions>
+                    <DataGrid x:Name="MonitoringGrid" AutoGenerateColumns="False" Margin="0,0,0,10" Background="#FFCCD2EE" BorderBrush="#FF545C95">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="ID" Binding="{Binding id}" Width="50"/>
+                            <DataGridTextColumn Header="Маркировка" Binding="{Binding markingid}" Width="*"/>
+                            <DataGridTextColumn Header="Отправитель" Binding="{Binding SenderDisplayName}" Width="*"/>
+                            <!-- Изменено здесь -->
+                            <DataGridTextColumn Header="Получатель" Binding="{Binding ReceiverDisplayName}" Width="*"/>
+                            <!-- Изменено здесь -->
+                            <DataGridTextColumn Header="Терминал отправления" Binding="{Binding DepartureTerminal.name}" Width="*"/>
+                            <DataGridTextColumn Header="Терминал назначения" Binding="{Binding DestinationTerminal.name}" Width="*"/>
+                            <DataGridTextColumn Header="Вес (кг)" Binding="{Binding weight}" Width="100"/>
+                            <DataGridTextColumn Header="Объем (м³)" Binding="{Binding volume}" Width="100"/>
+                            <DataGridTextColumn Header="Стоимость" Binding="{Binding cost}" Width="100"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                    <Button Content="Экспортировать отчет" Click="ExportReport_Click" Grid.Row="1" Margin="0,10,0,0" BorderBrush="#FFA6B1E1" Background="#FFA6B1E1"/>
+                </Grid>
+            </TabItem>
+
+            <TabItem Header="Приём груза" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF">
+                <Grid Margin="10">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" MinWidth="92"/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Grid.Row="0" Grid.Column="0" Text="Маркировка" Margin="0,5,0,5"/>
+                    <TextBox x:Name="AdminMarkingBox" Grid.Row="0" Grid.Column="1" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FF545C95" SelectionBrush="#FF545C95"/>
+
+                    <TextBlock Grid.Row="1" Grid.Column="0" Text="Вес (кг)" Margin="0,5,0,5"/>
+                    <TextBox x:Name="AdminWeightBox" Grid.Row="1" Grid.Column="1" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FF545C95" SelectionBrush="#FF545C95"/>
+
+                    <TextBlock Grid.Row="2" Grid.Column="0" Text="Кол-во мест" Margin="0,5,0,5"/>
+                    <TextBox x:Name="AdminPlacesBox" Grid.Row="2" Grid.Column="1" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FF545C95" SelectionBrush="#FF545C95"/>
+
+                    <TextBlock Grid.Row="3" Grid.Column="0" Text="Примечания" Margin="0,5,0,5"/>
+                    <TextBox x:Name="AdminNotesBox" Grid.Row="3" Grid.Column="1" Margin="0,5,0,10" Background="#FFF4EEFF" BorderBrush="#FF545C95" SelectionBrush="#FF545C95"/>
+
+                    <TextBlock Grid.Row="4" Grid.Column="0" Text="Терминал" Margin="0,5,0,5"/>
+                    <ComboBox x:Name="AdminTerminalBox" Grid.Row="4" Grid.Column="1" Margin="0,5,0,10"
+                              DisplayMemberPath="name" SelectedValuePath="id" BorderBrush="#FF545C95">
+                        <ComboBox.Background>
+                            <LinearGradientBrush EndPoint="0,1">
+                                <GradientStop Color="#FFF0F0F0"/>
+                                <GradientStop Color="#FFF4EEFF" Offset="1"/>
+                            </LinearGradientBrush>
+                        </ComboBox.Background>
+                    </ComboBox>
+
+                    <Button Grid.Row="5" Grid.Column="1" Content="Принять груз" 
+                            Click="AdminAcceptCargo_Click" Margin="0,10,0,0" Background="#FFA6B1E1" BorderBrush="#FFA6B1E1" Grid.RowSpan="2"/>
+                    <TextBlock Grid.Row="2" Grid.Column="0" Text="Объем (м³)" Margin="14,20,21,19" FontSize="10" Grid.RowSpan="2"/>
+                </Grid>
+            </TabItem>
+
+            <!-- Вкладка: Управление грузами -->
+            <TabItem Header="Грузы" BorderBrush="#FFF4EEFF" Background="#FFF4EEFF">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <DataGrid x:Name="AdminCargoGrid" AutoGenerateColumns="False" Margin="0,0,0,10" Background="#FFCCD2EE" BorderBrush="#FF545C95">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="ID" Binding="{Binding id}" Width="50"/>
+                            <DataGridTextColumn Header="Маркировка" Binding="{Binding markingid}" Width="*"/>
+                            <DataGridTextColumn Header="Вес" Binding="{Binding weight}" Width="80"/>
+                            <DataGridTextColumn Header="Мест" Binding="{Binding places}" Width="60"/>
+                            <DataGridTextColumn Header="Статус" Binding="{Binding status}" Width="100"/>
+                            <DataGridTextColumn Header="Оплата" Binding="{Binding payment_status}" Width="100"/>
+                            <DataGridTextColumn Header="Терминал" Binding="{Binding Terminal.name}" Width="*"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+
+                    <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Left">
+                        <TextBox x:Name="AdminSearchMarkingBox" Width="150" Margin="0,0,5,0" Background="#FFF4EEFF" BorderBrush="#FF545C95" SelectionBrush="#FF545C95"/>
+                        
+                        <Button Content="Отметить оплату" Click="AdminMarkAsPaid_Click" Margin="0,0,5,0" BorderBrush="#FFA6B1E1" Background="#FFA6B1E1" Width="150"/>
+                        <Button Content="Выдать груз" Click="AdminReleaseCargo_Click" Margin="0,0,5,0" Background="#FFA6B1E1" BorderBrush="#FFA6B1E1" Width="150"/>
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>

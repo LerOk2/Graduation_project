@@ -1,0 +1,1182 @@
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.csproj.AssemblyReference.cache
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\AccountantWindow.baml
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\AdminWindow.baml
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\LogistWindow.baml
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\MainWindow.baml
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\ManagerWindow.baml
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\OperatorWindow.baml
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\StorekeeperWindow.baml
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\AccountantWindow.g.cs
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\AdminWindow.g.cs
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\LogistWindow.g.cs
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\ManagerWindow.g.cs
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\OperatorWindow.g.cs
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\StorekeeperWindow.g.cs
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\App.g.cs
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp_MarkupCompile.cache
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.g.resources
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.AssemblyInfoInputs.cache
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.AssemblyInfo.cs
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.csproj.CoreCompileInputs.cache
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.exe
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.deps.json
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.runtimeconfig.json
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.pdb
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Humanizer.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Npgsql.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\SkiaSharp.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Text.Json.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Document.NET.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Drawing.NET.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.PDF.NET.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Words.NET.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\osx\native\libSkiaSharp.dylib
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\libSkiaSharp.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\libSkiaSharp.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\libSkiaSharp.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+D:\transport\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\Transpor.FA8416A7.Up2Date
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.dll
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\refint\TransportApp.dll
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.pdb
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.genruntimeconfig.cache
+D:\transport\TransportApp\TransportApp\obj\Debug\net8.0-windows\ref\TransportApp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.exe
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.deps.json
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.runtimeconfig.json
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.pdb
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Humanizer.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Npgsql.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\SkiaSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Text.Json.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Document.NET.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Drawing.NET.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.PDF.NET.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Words.NET.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\osx\native\libSkiaSharp.dylib
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\libSkiaSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\libSkiaSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\libSkiaSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.csproj.AssemblyReference.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AccountantWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AdminWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\LogistWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\MainWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\ManagerWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\OperatorWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\StorekeeperWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AccountantWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AdminWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\LogistWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\ManagerWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\OperatorWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\StorekeeperWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\App.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp_MarkupCompile.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.g.resources
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.AssemblyInfoInputs.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.AssemblyInfo.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.csproj.CoreCompileInputs.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\Transpor.FA8416A7.Up2Date
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\refint\TransportApp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.pdb
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.genruntimeconfig.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\ref\TransportApp.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.exe
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.deps.json
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.runtimeconfig.json
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.pdb
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Npgsql.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\SkiaSharp.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Document.NET.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Drawing.NET.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.PDF.NET.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Words.NET.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\osx\native\libSkiaSharp.dylib
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\libSkiaSharp.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\libSkiaSharp.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\libSkiaSharp.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.csproj.AssemblyReference.cache
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AccountantWindow.baml
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AdminWindow.baml
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\LogistWindow.baml
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\ManagerWindow.baml
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\OperatorWindow.baml
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\StorekeeperWindow.baml
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AccountantWindow.g.cs
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AdminWindow.g.cs
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\LogistWindow.g.cs
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\ManagerWindow.g.cs
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\OperatorWindow.g.cs
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\StorekeeperWindow.g.cs
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp_MarkupCompile.cache
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.g.resources
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.AssemblyInfoInputs.cache
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.AssemblyInfo.cs
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.csproj.CoreCompileInputs.cache
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\Transpor.FA8416A7.Up2Date
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\refint\TransportApp.dll
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.pdb
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.genruntimeconfig.cache
+C:\Users\Яна\Desktop\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\ref\TransportApp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.exe
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.deps.json
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.runtimeconfig.json
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.pdb
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Humanizer.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Npgsql.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\SkiaSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Text.Json.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Document.NET.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Drawing.NET.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.PDF.NET.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Words.NET.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\osx\native\libSkiaSharp.dylib
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\libSkiaSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\libSkiaSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\libSkiaSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.csproj.AssemblyReference.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AccountantWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AdminWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\LogistWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\MainWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\ManagerWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\OperatorWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\StorekeeperWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AccountantWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AdminWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\LogistWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\ManagerWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\OperatorWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\StorekeeperWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\App.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp_MarkupCompile.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.g.resources
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.AssemblyInfoInputs.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.AssemblyInfo.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.csproj.CoreCompileInputs.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\Transpor.FA8416A7.Up2Date
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\refint\TransportApp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.pdb
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.genruntimeconfig.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\ref\TransportApp.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.exe
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.deps.json
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.runtimeconfig.json
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.pdb
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Npgsql.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\SkiaSharp.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Document.NET.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Drawing.NET.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.PDF.NET.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Words.NET.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\osx\native\libSkiaSharp.dylib
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\libSkiaSharp.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\libSkiaSharp.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\libSkiaSharp.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.csproj.AssemblyReference.cache
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AccountantWindow.baml
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AdminWindow.baml
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\CounterpartyEditWindow.baml
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\LogistWindow.baml
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\ManagerWindow.baml
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\OperatorWindow.baml
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\StorekeeperWindow.baml
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AccountantWindow.g.cs
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AdminWindow.g.cs
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\CounterpartyEditWindow.g.cs
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\LogistWindow.g.cs
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\ManagerWindow.g.cs
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\OperatorWindow.g.cs
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\StorekeeperWindow.g.cs
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp_MarkupCompile.cache
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.g.resources
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.AssemblyInfoInputs.cache
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.AssemblyInfo.cs
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.csproj.CoreCompileInputs.cache
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\Transpor.FA8416A7.Up2Date
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\refint\TransportApp.dll
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.pdb
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.genruntimeconfig.cache
+C:\Users\Яна\Desktop\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\ref\TransportApp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.exe
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.deps.json
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.runtimeconfig.json
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.pdb
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Humanizer.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Npgsql.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\SkiaSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Text.Json.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Document.NET.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Drawing.NET.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.PDF.NET.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Words.NET.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\osx\native\libSkiaSharp.dylib
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\libSkiaSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\libSkiaSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\libSkiaSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.csproj.AssemblyReference.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AccountantWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AdminWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\CounterpartyEditWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\LogistWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\MainWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\ManagerWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\OperatorWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\StorekeeperWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AccountantWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\AdminWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\CounterpartyEditWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\LogistWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\ManagerWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\OperatorWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\StorekeeperWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\App.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp_MarkupCompile.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.g.resources
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.AssemblyInfoInputs.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.AssemblyInfo.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.csproj.CoreCompileInputs.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\Transpor.FA8416A7.Up2Date
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\refint\TransportApp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.pdb
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.genruntimeconfig.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp_3 (3)\TransportApp_2\TransportApp_2\TransportApp\TransportApp\obj\Debug\net8.0-windows\ref\TransportApp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.exe
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.deps.json
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.runtimeconfig.json
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\TransportApp.pdb
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Humanizer.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Npgsql.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\SkiaSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\System.Text.Json.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Document.NET.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Drawing.NET.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.PDF.NET.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\Xceed.Words.NET.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\osx\native\libSkiaSharp.dylib
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-arm64\native\libSkiaSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x64\native\libSkiaSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win-x86\native\libSkiaSharp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.csproj.AssemblyReference.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\AccountantWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\AdminWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\CounterpartyEditWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\LogistWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\MainWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\ManagerWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\OperatorWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\StorekeeperWindow.baml
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\AccountantWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\AdminWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\CounterpartyEditWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\LogistWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\ManagerWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\OperatorWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\StorekeeperWindow.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\App.g.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp_MarkupCompile.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.g.resources
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.AssemblyInfoInputs.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.AssemblyInfo.cs
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.csproj.CoreCompileInputs.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\Transpor.FA8416A7.Up2Date
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\refint\TransportApp.dll
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.pdb
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\TransportApp.genruntimeconfig.cache
+D:\БГУИР 1 семестр\ДИПЛОМ\приложение\TransportApp\TransportApp\TransportApp\TransportApp\TransportApp\obj\Debug\net8.0-windows\ref\TransportApp.dll

@@ -1,0 +1,24 @@
+CREATE OR REPLACE FUNCTION update_cargo_transportid()
+RETURNS TRIGGER AS $$
+BEGIN
+    -- Обновляем transportid для новой/обновленной записи Cargos
+    UPDATE Cargos c
+    SET transportid = (
+        SELECT t.id
+        FROM Transports t
+        WHERE t.markingid IS NOT NULL
+          AND ',' || t.markingid || ',' LIKE '%,' || c.markingid || ',%'
+        LIMIT 1
+    )
+    WHERE c.id = NEW.id
+      AND c.transportid IS NULL;
+    
+    RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
+
+CREATE TRIGGER cargo_after_insert_update
+AFTER INSERT OR UPDATE ON Cargos
+FOR EACH ROW
+WHEN (NEW.transportid IS NULL)
+EXECUTE FUNCTION update_cargo_transportid();
